@@ -26,7 +26,7 @@ Repositori de exercicis i projectes de **`Serveis de Xarxa`**. La idea de aquest
 
 * **Llista de tasques:**
 
-    * **🟢 Lliurada |** *[UD 1 - Repàs Ubuntu Server](./UD2%20-%20DHCP/)*
+    * **🟢 Lliurada |** [UD 1 - Repàs Ubuntu Server](./UD2%20-%20DHCP/)
 
 ## 🔹 UD2
 
@@ -38,10 +38,12 @@ Repositori de exercicis i projectes de **`Serveis de Xarxa`**. La idea de aquest
 
 * **Llista de tasques:**
 
-    * **🟢 Lliurada |** *[UD 3 - AA1 Diagnosi DNS](./UD3%20-%20DNS/Diagnosi%20DNS/)*
+    * **🟢 Lliurada |** [UD 3 - AA1 Diagnosi DNS](./UD3%20-%20DNS/Diagnosi%20DNS/)
 
-    * **🟢 Lliurada |** *[UD 3 - AA2 Comandes DNS](./UD3%20-%20DNS/AA2%20Comandes%20DNS/)*
+    * **🟢 Lliurada |** [UD 3 - AA2 Comandes DNS](./UD3%20-%20DNS/AA2%20Comandes%20DNS/)
 
+---
 
-## Ús d'Inteligència Artificial
+## **ÚS D'INTELIGÈNCIA ARTIFICIAL**
 
+* **[Enllaç conversa IA - Plantilla README.md](https://share.gemini.google/5iS8sTomcm1W)**
