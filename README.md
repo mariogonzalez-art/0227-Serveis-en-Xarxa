@@ -12,11 +12,11 @@ Repositori de exercicis i projectes de **`Serveis de Xarxa`**. La idea de aquest
 
 | UD | Tasca | Estat (🟢🟡🔴) |
 |---|---|---|
+| ? | Preparació del repositori de 0227 Serveis en Xarxa | 🟡 En curs |
 | UD 1 | Repàs xarxes TCP/IP | 🟢 Lliurada |
 | UD 2 | AA2 Avaluació Server DHCP | 🟢 Lliurada |
 | UD 3 | AA1 Diagnosi DNS | 🟢 Lliurada |
 | UD 3 | AA2 Comandes DNS | 🟢 Lliurada |
-| ? | Preparació del repositori de 0227 Serveis en Xarxa | 🟡 En curs |
 
 
 ---
