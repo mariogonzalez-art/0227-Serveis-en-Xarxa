@@ -26,7 +26,7 @@ Repositori de exercicis i projectes de **`Serveis de Xarxa`**. La idea de aquest
 
 * **Llista de tasques:**
 
-    * **🟢 Lliurada |** [UD 1 - Repàs Ubuntu Server](./UD2%20-%20DHCP/)
+    * **🟢 Lliurada |** [UD 1 - Repàs Ubuntu Server](./UD1%20-%20Repàs/)
 
 ## 🔹 UD2
 
