@@ -1,0 +1,47 @@
+# Serveis de Xarxa
+
+> **Nom:** [Mario Gonzalez]  
+> **Grup:** [SMX 2A]  
+> **Última actualització:** [26/11/2026]
+
+Repositori de exercicis i projectes de **`Serveis de Xarxa`**. La idea de aquest repositori és anar actualitzant la documentació i l'estat real de cada tasca al llarg del curs.
+
+---
+
+## Llista de tasques
+
+| UD | Tasca | Estat (🟢🟡🔴) |
+|---|---|---|
+| UD 1 | Repàs xarxes TCP/IP | 🟢 Lliurada |
+| UD 2 | AA2 Avaluació Server DHCP | 🟢 Lliurada |
+| UD 3 | AA1 Diagnosi DNS | 🟢 Lliurada |
+| UD 3 | AA2 Comandes DNS | 🟢 Lliurada |
+| ? | Preparació del repositori de 0227 Serveis en Xarxa | 🟡 En curs |
+
+
+---
+
+
+## 🔹 UD1
+
+* **Llista de tasques:**
+
+    * **🟢 Lliurada |** *[UD 1 - Repàs Ubuntu Server](./UD2%20-%20DHCP/)*
+
+## 🔹 UD2
+
+* **Llista de tasques:**
+
+    * **🟢 Lliurada |** [UD 2 - AA2 Avaluació Server DHCP](./UD2%20-%20DHCP/)
+
+## 🔹UD3
+
+* **Llista de tasques:**
+
+    * **🟢 Lliurada |** *[UD 3 - AA1 Diagnosi DNS](./UD3%20-%20DNS/Diagnosi%20DNS/)*
+
+    * **🟢 Lliurada |** *[UD 3 - AA2 Comandes DNS](./UD3%20-%20DNS/AA2%20Comandes%20DNS/)*
+
+
+## Ús d'Inteligència Artificial
+
