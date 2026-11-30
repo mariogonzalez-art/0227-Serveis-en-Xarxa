@@ -17,6 +17,7 @@ Repositori de exercicis i projectes de **`Serveis de Xarxa`**. La idea de aquest
 | UD 2 | AA2 Avaluació Server DHCP | 🟢 Lliurada |
 | UD 3 | AA1 Diagnosi DNS | 🟢 Lliurada |
 | UD 3 | AA2 Comandes DNS | 🟢 Lliurada |
+| UD 3 | AA3 Desplegament servidor Linux DNS | 🟡 En curs |
 
 
 ---
@@ -41,6 +42,8 @@ Repositori de exercicis i projectes de **`Serveis de Xarxa`**. La idea de aquest
     * **🟢 Lliurada |** [UD 3 - AA1 Diagnosi DNS](./UD3%20-%20DNS/Diagnosi%20DNS/)
 
     * **🟢 Lliurada |** [UD 3 - AA2 Comandes DNS](./UD3%20-%20DNS/AA2%20Comandes%20DNS/)
+
+    * **🟡 En curs |** [UD 3 - AA3 Desplegament servidor Linux DNS](./UD3%20-%20DNS/AA3%20Desplegament%20servidor%20Linux%20DNS/)
 
 ---
 
