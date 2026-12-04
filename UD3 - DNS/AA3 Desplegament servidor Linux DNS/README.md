@@ -194,6 +194,13 @@ zone "2.168.192.in-addr.arpa" {
 
 ### 3.2 Crear el fitxer de zona directa
 
+Primerament, agafem el nostre darrer octet de la nostra màquina física (el nostre pc) i la posem com a darre octet del nostre client (Zorin OS).
+
+![](./img/14.png)
+
+![](./img/15.png)
+
+
 Pots partir de `/etc/bind/db.local`, però elimina o adapta els registres de loopback que no corresponguin al teu domini. El fitxer ha de contenir:
 
 - Un registre `SOA` amb el servidor primari, el contacte administratiu i els temporitzadors.
@@ -205,21 +212,23 @@ Estructura de referència. Substitueix `XX` pel codi de la zona, `C` pel tercer 
 
 ```dns
 $TTL 604800
-@   IN  SOA nsl.serveisXX.test. admin.serveisXX.test. (
+@   IN  SOA nsl.serveis13.test. admin.serveis13.test. (
         2026113001 ; serial: incrementa'l cada vegada que edites la zona
         3600       ; refresh
         900        ; retry
         2419200    ; expire
         86400 )    ; negative cache TTL
 
-@       IN  NS      nsl.serveisXX.test.
-nsl     IN  A       192.168.C.X
-gw      IN  A       192.168.C.254
-client  IN  A       192.168.C.Y
-server  IN  CNAME   nsl.serveisXX.test.
+@       IN  NS      nsl.serveis13.test.
+nsl     IN  A       192.168.2.13
+gw      IN  A       192.168.2.254
+client  IN  A       192.168.2.227
+server  IN  CNAME   nsl.serveis13.test.
 ```
 
-![](./img/14.png)
+<br>
+
+![](./img/16.png)
 
 
 Canvia les adreces pels valors reals assignats. El punt final dels FQDN dins d'un fitxer de zona indica que són noms absoluts; ometre'l pot fer que BIND hi afegeixi el domini de la zona.
@@ -237,11 +246,14 @@ $TTL 604800
         2419200
         86400 )
 
-@       IN  NS      nsl.serveisXX.test.
-X       IN  PTR     nsl.serveisXX.test.
-254     IN  PTR     gw.serveisXX.test.
-Y       IN  PTR     client.serveisXX.test.
+@       IN  NS      nsl.serveis13.test.
+13      IN  PTR     nsl.serveis13.test.
+254     IN  PTR     gw.serveis13.test.
+227     IN  PTR     client.serveis13.test.
 ```
+
+![](./img/17.png)
+
 
 En aquest fitxer, `X` i `Y` són només els últims octets de les adreces del servidor i del client (no escriguis la IP completa al camp `PTR`). `C` continua sent el tercer octet de la xarxa. Desa el fitxer com `/etc/bind/zones/db.192.168.C` i incrementa el número de sèrie del `SOA` cada vegada que canviïs les dades de la zona.
 
@@ -254,6 +266,11 @@ sudo named-checkconf
 sudo named-checkzone serveisXX.test /etc/bind/zones/db.serveisXX.test
 sudo named-checkzone C.168.192.in-addr.arpa /etc/bind/zones/db.192.168.C
 ```
+
+Comprovem...
+
+![](./img/18.png)
+
 
 Si les comprovacions no mostren errors, reinicia el servei i consulta el DNS local:
 
