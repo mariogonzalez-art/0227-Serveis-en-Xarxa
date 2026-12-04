@@ -283,6 +283,13 @@ dig @192.168.C.X gw.serveisXX.test A
 dig @192.168.C.X -x 192.168.C.X
 ```
 
+![](./img/19.png)
+
+![](./img/20.png)
+
+![](./img/21.png)
+
+
 Comprova que els noms resolen a les adreces assignades i que la consulta inversa retorna el FQDN esperat. Una resposta `NXDOMAIN` és diferent d'un error de servei: indica que el nom consultat no existeix a la zona que ha respost.
 
 > **[CAPTURA 2 — Zones directa i inversa]** Mostra els registres dels dos fitxers de zona i les sortides de `named-checkconf` i `named-checkzone` per a cada zona. Afegeix consultes `dig` de la zona directa (inclòs l'àlies) i una consulta inversa; han de correspondre a les IP i als noms assignats al teu laboratori.
