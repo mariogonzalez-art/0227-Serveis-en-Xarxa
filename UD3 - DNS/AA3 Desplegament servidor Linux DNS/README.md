@@ -319,6 +319,8 @@ zone "waytoit.test" {
 };
 ```
 
+![](./img/22.png)
+
 En versions o exemples antics de BIND es pot trobar `slave` en lloc de `secondary`, i `masters` en lloc de `primaries`. Fes servir una sola sintaxi coherent amb la versió instal·lada. El servidor primari de `waytoit.test` ha de permetre la transferència cap a la IP del teu secundari.
 
 Demana a BIND que actualitzi la còpia i comprova que la zona respon:
@@ -328,6 +330,8 @@ sudo rndc refresh waytoit.test
 sudo journalctl -u bind9 -n 50 --no-pager
 dig @127.0.0.1 waytoit.test SOA
 ```
+
+![](./img/23.png)
 
 La còpia secundària es desa a `/var/cache/bind`. Si no apareix o no respon, comprova la IP del primari, la connectivitat i els permisos de transferència al servidor primari. `rndc refresh` demana una comprovació d'actualització; no és el mateix que editar el fitxer d'una zona primària.
 
